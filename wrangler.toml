@@ -6,7 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "bot-500-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "9459ec39-ae2d-452d-96c2-ce9e06f3ddd0"
 
 [triggers]
 # 13:00 UTC = 09:00 America/Manaus (UTC-4)
