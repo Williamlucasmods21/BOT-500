@@ -1,0 +1,13 @@
+name = "bot-500"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bot-500-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[triggers]
+# 13:00 UTC = 09:00 America/Manaus (UTC-4)
+crons = ["0 13 * * *"]
